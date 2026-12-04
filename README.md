@@ -10,7 +10,7 @@
 
 ## 🥅 Quick Start
 
-Upon initialization, the application mutes all microphones. To unmute, press <kbd>Control_Left</kbd>+<kbd>Space</kbd>, and release to mute again.
+Upon initialization, the application mutes all microphones. To unmute, press <kbd>Control_L</kbd>+<kbd>Space</kbd>, and release to mute again.
 
 - Suspend/resume functionality available via `SIGUSR1`.
 
